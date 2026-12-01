@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-11-23T02:56:50.138Z",
+  "updatedAt": "2026-12-01T12:37:49.827Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 69,
+    "completedFlights": 70,
     "totalFlights": 120,
-    "percent": 57
+    "percent": 58
   },
   "stats": {
-    "landings": 69,
-    "kilometers": 47219,
-    "flightMinutes": 9932,
-    "flightTime": "165h32"
+    "landings": 70,
+    "kilometers": 47859,
+    "flightMinutes": 10067,
+    "flightTime": "167h47"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Vladivostok",
-    "country": "Rússia",
-    "icao": "UHWW",
-    "airportName": "",
-    "legId": 60
-  },
-  "next": {
     "city": "Khabarovsk",
     "country": "Rússia",
     "icao": "UHHH",
     "airportName": "",
     "legId": 61
+  },
+  "next": {
+    "city": "Magadan",
+    "country": "Rússia",
+    "icao": "UHMM",
+    "airportName": "",
+    "legId": 62
   },
   "legs": [
     {
@@ -1222,12 +1222,12 @@
         "name": "Khabarovsk",
         "icao": "UHHH"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 346,
+      "duration": "2h15",
       "chapter": "Extremo Oriente",
       "continent": "Ásia",
-      "km": 0
+      "km": 641
     },
     {
       "id": 62,

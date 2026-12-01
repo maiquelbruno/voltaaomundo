@@ -558,5 +558,13 @@
     "country": "RU",
     "lat": 43.396256,
     "lon": 132.148155
+  },
+  {
+    "icao": "UHHH",
+    "name": "Khabarovsk Novy Airport",
+    "muni": "Khabarovsk",
+    "country": "RU",
+    "lat": 48.528338,
+    "lon": 135.188588
   }
 ]
