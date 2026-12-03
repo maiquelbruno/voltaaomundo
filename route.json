@@ -574,5 +574,13 @@
     "country": "RU",
     "lat": 53.516446,
     "lon": 142.881426
+  },
+  {
+    "icao": "UHMM",
+    "name": "Sokol Airport",
+    "muni": "Magadan",
+    "country": "RU",
+    "lat": 59.9109992980957,
+    "lon": 150.72000122070312
   }
 ]

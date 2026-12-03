@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-02T13:15:37.806Z",
+  "updatedAt": "2026-12-03T13:46:13.013Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 71,
+    "completedFlights": 72,
     "totalFlights": 121,
-    "percent": 59
+    "percent": 60
   },
   "stats": {
-    "landings": 71,
-    "kilometers": 48687,
-    "flightMinutes": 10243,
-    "flightTime": "170h43"
+    "landings": 72,
+    "kilometers": 49561,
+    "flightMinutes": 10427,
+    "flightTime": "173h47"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Okha",
-    "country": "Rússia",
-    "icao": "UHSH",
-    "airportName": "",
-    "legId": 62
-  },
-  "next": {
     "city": "Magadan",
     "country": "Rússia",
     "icao": "UHMM",
     "airportName": "",
     "legId": 122
+  },
+  "next": {
+    "city": "Anadyr",
+    "country": "Rússia",
+    "icao": "UHMA",
+    "airportName": "",
+    "legId": 63
   },
   "legs": [
     {
@@ -1256,12 +1256,12 @@
         "name": "Magadan",
         "icao": "UHMM"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 472,
+      "duration": "3h04",
       "chapter": "Extremo Oriente",
       "continent": "Ásia",
-      "km": 0
+      "km": 874
     },
     {
       "id": 63,
