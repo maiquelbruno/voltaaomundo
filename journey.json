@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-03T13:46:13.013Z",
+  "updatedAt": "2026-12-04T14:20:28.201Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 72,
-    "totalFlights": 121,
+    "completedFlights": 73,
+    "totalFlights": 122,
     "percent": 60
   },
   "stats": {
-    "landings": 72,
-    "kilometers": 49561,
-    "flightMinutes": 10427,
-    "flightTime": "173h47"
+    "landings": 73,
+    "kilometers": 50697,
+    "flightMinutes": 10679,
+    "flightTime": "177h59"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Magadan",
+    "city": "Ust Pakhachi",
     "country": "Rússia",
-    "icao": "UHMM",
+    "icao": "UHPA",
     "airportName": "",
-    "legId": 122
+    "legId": 63
   },
   "next": {
     "city": "Anadyr",
     "country": "Rússia",
     "icao": "UHMA",
     "airportName": "",
-    "legId": 63
+    "legId": 124
   },
   "legs": [
     {
@@ -1268,6 +1268,23 @@
       "from": {
         "name": "Magadan",
         "icao": "UHMM"
+      },
+      "to": {
+        "name": "Ust Pakhachi",
+        "icao": "UHPA"
+      },
+      "completed": true,
+      "nm": 613,
+      "duration": "4h12",
+      "chapter": "Extremo Oriente",
+      "continent": "Ásia",
+      "km": 1135
+    },
+    {
+      "id": 124,
+      "from": {
+        "name": "Ust-Pakhachi",
+        "icao": "UHPA"
       },
       "to": {
         "name": "Anadyr",

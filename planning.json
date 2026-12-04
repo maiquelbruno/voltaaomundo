@@ -1,9 +1,9 @@
 {
   "schema": "voltaomundo.planning.v1",
-  "updatedAt": "2026-12-03T13:46:17.059Z",
+  "updatedAt": "2026-12-04T14:20:33.391Z",
   "title": "Volta ao Mundo",
   "description": "Planejamento previsto da jornada; a execução pode ser adaptada conforme autonomia e condições operacionais.",
-  "totalFlights": 121,
+  "totalFlights": 122,
   "continents": 5,
   "chapters": [
     {
@@ -575,6 +575,13 @@
           "id": "63",
           "from": "Magadan",
           "fromIcao": "UHMM",
+          "to": "Ust Pakhachi",
+          "toIcao": "UHPA"
+        },
+        {
+          "id": "124",
+          "from": "Ust-Pakhachi",
+          "fromIcao": "UHPA",
           "to": "Anadyr",
           "toIcao": "UHMA"
         }

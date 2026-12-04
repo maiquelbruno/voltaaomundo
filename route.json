@@ -582,5 +582,13 @@
     "country": "RU",
     "lat": 59.9109992980957,
     "lon": 150.72000122070312
+  },
+  {
+    "icao": "UHPA",
+    "name": "Ust-Pakhachi Airport",
+    "muni": "Ust-Pakhachi",
+    "country": "RU",
+    "lat": 60.556587,
+    "lon": 169.107707
   }
 ]
