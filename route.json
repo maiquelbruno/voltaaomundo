@@ -590,5 +590,13 @@
     "country": "RU",
     "lat": 60.556587,
     "lon": 169.107707
+  },
+  {
+    "icao": "UHMA",
+    "name": "Ugolny Yuri Ryktheu Airport",
+    "muni": "Anadyr",
+    "country": "RU",
+    "lat": 64.734902,
+    "lon": 177.740997
   }
 ]
