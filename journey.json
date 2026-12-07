@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-05T13:15:10.404Z",
+  "updatedAt": "2026-12-07T01:10:40.651Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 74,
+    "completedFlights": 75,
     "totalFlights": 122,
     "percent": 61
   },
   "stats": {
-    "landings": 74,
-    "kilometers": 51352,
-    "flightMinutes": 10813,
-    "flightTime": "180h13"
+    "landings": 75,
+    "kilometers": 52232,
+    "flightMinutes": 11019,
+    "flightTime": "183h39"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Anadyr",
-    "country": "Rússia",
-    "icao": "UHMA",
-    "airportName": "",
-    "legId": 124
-  },
-  "next": {
     "city": "Nome",
     "country": "Estados Unidos",
     "icao": "PAOM",
     "airportName": "",
     "legId": 64
+  },
+  "next": {
+    "city": "Manley Hot Springs",
+    "country": "Estados Unidos",
+    "icao": "PAML",
+    "airportName": "",
+    "legId": 65
   },
   "legs": [
     {
@@ -1307,12 +1307,12 @@
         "name": "Nome",
         "icao": "PAOM"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 475,
+      "duration": "3h26",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": 880
     },
     {
       "id": 65,

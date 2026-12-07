@@ -598,5 +598,13 @@
     "country": "RU",
     "lat": 64.734902,
     "lon": 177.740997
+  },
+  {
+    "icao": "PAOM",
+    "name": "Nome Airport",
+    "muni": "Nome",
+    "country": "US",
+    "lat": 64.51219940185547,
+    "lon": -165.44500732421875
   }
 ]
