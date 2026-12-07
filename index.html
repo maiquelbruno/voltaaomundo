@@ -1526,6 +1526,26 @@ async function loadAirportsDatabase(){
     if(d < -180) return lon2 + 360;
     return lon2;
   }
+  // Longitude contínua usada SOMENTE no mapa 2D (OpenStreetMap e OpenTopo).
+  // Sem isso, ao cruzar a linha de 180° (Rússia -> EUA) o ponto "pula" para a
+  // cópia oposta do mundo e o mapa/rastro quebra. Os valores originais dos
+  // waypoints (journey.json, globo 3D e cálculos) permanecem intactos.
+  function lonDelta(from, to){
+    var d = to - from;
+    while(d > 180) d -= 360;
+    while(d < -180) d += 360;
+    return d;
+  }
+  function mapLonOf(wp){
+    var lon = null, approx = null;
+    for(var i = 0; i < route.length; i++){
+      var w = route[i];
+      lon = (lon === null) ? w.lon : lon + lonDelta(lon, w.lon);
+      if(w === wp) return lon;
+      if(approx === null && w.lat === wp.lat && w.lon === wp.lon) approx = lon;
+    }
+    return approx !== null ? approx : wp.lon;
+  }
   function easeInOutQuad(t){ return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2) / 2; }
 
   // ---------- State ----------
@@ -2231,7 +2251,7 @@ async function loadAirportsDatabase(){
 
   function addStopMarker(wp, isStart){
     var dot = L.divIcon({ className:'', html:'<div class="airport-dot' + (isStart ? ' start' : '') + '"></div>', iconSize:[13,13], iconAnchor:[6,6] });
-    var m = L.marker([wp.lat, wp.lon], { icon: dot }).addTo(markerLayer);
+    var m = L.marker([wp.lat, mapLonOf(wp)], { icon: dot }).addTo(markerLayer);
     var label = '<span class="lbl-city">' + (wp.muni || wp.name) + '</span>' + flagIconHtml(wp.country, 'lbl-flag');
     m.bindTooltip(label, { permanent:true, direction:'right', className:'stop-label', offset:[8,0] });
     return m;
@@ -2262,6 +2282,15 @@ async function loadAirportsDatabase(){
     return pts;
   }
 
+  // Versão para o mapa 2D: mesma geodésica, mas com longitude contínua (sem
+  // corte em ±180°). O globo 3D continua usando geodesicPoints().
+  function mapGeodesicPoints(a, b, count){
+    var aLon = mapLonOf(a), bLon = aLon + lonDelta(aLon, mapLonOf(b));
+    return geodesicPoints({lat:a.lat, lon:aLon}, {lat:b.lat, lon:bLon}, count).map(function(p){
+      return {lat:p.lat, lon:aLon + lonDelta(aLon, p.lon)};
+    });
+  }
+
   function splitAntimeridian(points){
     var parts = [];
     var current = [];
@@ -2281,7 +2310,7 @@ async function loadAirportsDatabase(){
   }
 
   function addGeodesicToLayer(a, b, layer, options, count){
-    var parts = splitAntimeridian(geodesicPoints(a,b,count || 48));
+    var parts = splitAntimeridian(mapGeodesicPoints(a,b,count || 48));
     parts.forEach(function(part){ L.polyline(part, options).addTo(layer); });
   }
 
@@ -2303,7 +2332,7 @@ async function loadAirportsDatabase(){
     if(route.length){
       var last = route[route.length-1];
       var rot = route.length > 1 ? bearing(route[route.length-2], last) : 0;
-      planeMarker = L.marker([last.lat, last.lon], { icon: planeDivIcon(rot, false), zIndexOffset: 1000 }).addTo(map);
+      planeMarker = L.marker([last.lat, mapLonOf(last)], { icon: planeDivIcon(rot, false), zIndexOffset: 1000 }).addTo(map);
     }
     if(settings.mapStyle === 'globe'){ globePlaybackLabels=[]; initGlobe().then(function(ok){ if(ok){ updateGlobeStatic(); resizeGlobe(); }}); }
     updatePlayButton();
@@ -2315,14 +2344,14 @@ async function loadAirportsDatabase(){
       fitGlobeToRoute();
       return;
     }
-    var bounds = L.latLngBounds(route.map(function(wp){ return [wp.lat, wp.lon]; }));
+    var bounds = L.latLngBounds(route.map(function(wp){ return [wp.lat, mapLonOf(wp)]; }));
     map.fitBounds(bounds, { padding: [60,60], maxZoom: 6 });
   }
 
   // Zoom padrão de cada perna. Se o usuário já escolheu um zoom pelo mouse,
   // esse valor passa a ser preservado para todas as pernas seguintes.
   function computeLegZoom(a, b){
-    var pts = geodesicPoints(a,b,24).map(function(p){ return [p.lat,p.lon]; });
+    var pts = mapGeodesicPoints(a,b,24).map(function(p){ return [p.lat,p.lon]; });
     var bounds = L.latLngBounds(pts);
     var z = map.getBoundsZoom(bounds, false, L.point(100, 100));
     if(!isFinite(z)) z = 6;
@@ -2362,7 +2391,7 @@ async function loadAirportsDatabase(){
       setTimeout(function(){resolve(token===playbackToken);}, globeFirstLegDone?80:1400);
       globeFirstLegDone=true;
       return;
-    }var settled=false;function finish(ok){if(settled)return;settled=true;map.off('moveend',finish);if(activeCenterCancel===cancel)activeCenterCancel=null;resolve(ok!==false);}function cancel(){finish(false);}activeCenterCancel=cancel;var targetZoom=playbackUserZoomed?playbackZoom:zoom;map.once('moveend',finish);map.flyTo([p.lat,p.lon],targetZoom,{duration:.7});setTimeout(function(){finish(true);},850);});}
+    }var settled=false;function finish(ok){if(settled)return;settled=true;map.off('moveend',finish);if(activeCenterCancel===cancel)activeCenterCancel=null;resolve(ok!==false);}function cancel(){finish(false);}activeCenterCancel=cancel;var targetZoom=playbackUserZoomed?playbackZoom:zoom;map.once('moveend',finish);map.flyTo([p.lat,mapLonOf(p)],targetZoom,{duration:.7});setTimeout(function(){finish(true);},850);});}
 
 // Acompanhamento do avião no globo (estilo Google Earth). A câmera segue o
   // avião de curta distância, com o mundo girando sob ela. Se o usuário
@@ -2520,9 +2549,18 @@ async function loadAirportsDatabase(){
     }
     if(planeMarker){ map.removeLayer(planeMarker); planeMarker = null; }
     var brg = bearing(prev, next);
+    // Longitudes contínuas no mapa 2D: a perna cruza a linha de 180° sem o
+    // salto de uma volta inteira (Rússia -> EUA). No globo nada muda.
+    var prevMapLon = mapLonOf(prev);
+    var nextMapLon = prevMapLon + lonDelta(prevMapLon, mapLonOf(next));
+    function mapFlightPosition(t){
+      var p = greatCirclePosition({lat:prev.lat, lon:prevMapLon}, {lat:next.lat, lon:nextMapLon}, t);
+      p.lon = prevMapLon + lonDelta(prevMapLon, p.lon);
+      return p;
+    }
     var duration = Math.max(300, 4200 / settings.speed);
     var elapsed = 0, lastTs = null;
-    var flying = L.marker([prev.lat, prev.lon], { icon: planeDivIcon(brg, true), zIndexOffset: 1000 }).addTo(map);
+    var flying = L.marker([prev.lat, prevMapLon], { icon: planeDivIcon(brg, true), zIndexOffset: 1000 }).addTo(map);
     // Cada perna possui seu próprio grupo de rastro. Assim o rastro já percorrido
     // permanece na tela enquanto a perna seguinte começa, sem desenhar a rota
     // inteira antecipadamente.
@@ -2540,7 +2578,7 @@ async function loadAirportsDatabase(){
       // O rastro NÃO é removido ao terminar a perna. Ele permanece visível
       // para formar uma trilha contínua durante toda a reprodução.
       if(!aborted){
-        planeMarker = L.marker([next.lat, next.lon], { icon: planeDivIcon(brg, false), zIndexOffset: 1000 }).addTo(map);
+        planeMarker = L.marker([next.lat, mapLonOf(next)], { icon: planeDivIcon(brg, false), zIndexOffset: 1000 }).addTo(map);
       }
       onDone(!!aborted);
     }
@@ -2562,10 +2600,10 @@ async function loadAirportsDatabase(){
       // e voltar para ele, dando a impressão de rastro antecipado.
       for(var i=0;i<=count;i++){
         var f = t * (i / count);
-        pts.push(greatCirclePosition(prev,next,f));
+        pts.push(mapFlightPosition(f));
       }
       // Garante que o último ponto seja exatamente a posição atual.
-      pts[pts.length-1] = greatCirclePosition(prev,next,t);
+      pts[pts.length-1] = mapFlightPosition(t);
       splitAntimeridian(pts).forEach(function(part){
         L.polyline(part, {color:'#DC3B2E', weight:3, opacity:0.85, dashArray:'9,7'}).addTo(liveTrailLayer);
       });
@@ -2578,7 +2616,7 @@ async function loadAirportsDatabase(){
       else { elapsed += (ts-lastTs)*previewSpeed; lastTs=ts; }
       var t = Math.min(1, elapsed / duration);
       var e = easeInOutQuad(t);
-      var pos = greatCirclePosition(prev, next, e);
+      var pos = mapFlightPosition(e);
       flying.setLatLng([pos.lat, pos.lon]);
       if(ts - lastTrailUpdate > 70 || t >= 1){ drawLiveTrail(e); lastTrailUpdate = ts; }
       var z = playbackUserZoomed ? playbackZoom : followZoom;
@@ -2601,8 +2639,8 @@ async function loadAirportsDatabase(){
     if(isFirst){
       route.push(wp);
       addStopMarker(wp, true);
-      planeMarker = L.marker([wp.lat, wp.lon], { icon: planeDivIcon(0, false), zIndexOffset: 1000 }).addTo(map);
-      map.setView([wp.lat, wp.lon], 5);
+      planeMarker = L.marker([wp.lat, mapLonOf(wp)], { icon: planeDivIcon(0, false), zIndexOffset: 1000 }).addTo(map);
+      map.setView([wp.lat, mapLonOf(wp)], 5);
       finishAdd();
     } else {
       isBusy = true;
@@ -2612,7 +2650,7 @@ async function loadAirportsDatabase(){
       animateFlight(prev, wp, function(){
         addStopMarker(wp, false);
         drawSegment(prev, wp);
-        map.panTo([wp.lat, wp.lon]);
+        map.panTo([wp.lat, mapLonOf(wp)]);
         isBusy = false;
         setSearchEnabled(true);
         finishAdd();
@@ -2701,7 +2739,7 @@ async function loadAirportsDatabase(){
       resizeGlobe();
     } else {
       addStopMarker(route[0], true);
-      planeMarker = L.marker([route[0].lat, route[0].lon], { icon: planeDivIcon(0, false), zIndexOffset: 1000 }).addTo(map);
+      planeMarker = L.marker([route[0].lat, mapLonOf(route[0])], { icon: planeDivIcon(0, false), zIndexOffset: 1000 }).addTo(map);
     }
 
     try {
