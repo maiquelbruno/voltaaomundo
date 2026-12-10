@@ -606,5 +606,29 @@
     "country": "US",
     "lat": 64.51219940185547,
     "lon": -165.44500732421875
+  },
+  {
+    "icao": "PAML",
+    "name": "Manley Hot Springs Airport",
+    "muni": "Manley Hot Springs",
+    "country": "US",
+    "lat": 64.99188,
+    "lon": -150.644102
+  },
+  {
+    "icao": "PAFA",
+    "name": "Fairbanks International Airport",
+    "muni": "Fairbanks",
+    "country": "US",
+    "lat": 64.815102,
+    "lon": -147.856003
+  },
+  {
+    "icao": "PANC",
+    "name": "Ted Stevens Anchorage International Airport",
+    "muni": "Anchorage",
+    "country": "US",
+    "lat": 61.179004,
+    "lon": -149.992561
   }
 ]

@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-07T01:10:40.651Z",
+  "updatedAt": "2026-12-10T12:19:24.755Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 75,
+    "completedFlights": 78,
     "totalFlights": 122,
-    "percent": 61
+    "percent": 64
   },
   "stats": {
-    "landings": 75,
-    "kilometers": 52232,
-    "flightMinutes": 11019,
-    "flightTime": "183h39"
+    "landings": 78,
+    "kilometers": 53584,
+    "flightMinutes": 11309,
+    "flightTime": "188h29"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Nome",
+    "city": "Anchorage",
     "country": "Estados Unidos",
-    "icao": "PAOM",
+    "icao": "PANC",
     "airportName": "",
-    "legId": 64
+    "legId": 67
   },
   "next": {
-    "city": "Manley Hot Springs",
-    "country": "Estados Unidos",
-    "icao": "PAML",
+    "city": "Whitehorse",
+    "country": "Canadá",
+    "icao": "CYXY",
     "airportName": "",
-    "legId": 65
+    "legId": 68
   },
   "legs": [
     {
@@ -1324,12 +1324,12 @@
         "name": "Manley Hot Springs",
         "icao": "PAML"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 394,
+      "duration": "2h34",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": 730
     },
     {
       "id": 66,
@@ -1341,12 +1341,12 @@
         "name": "Fairbanks",
         "icao": "PAFA"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 80,
+      "duration": "0h34",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": 148
     },
     {
       "id": 67,
@@ -1358,12 +1358,12 @@
         "name": "Anchorage",
         "icao": "PANC"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 256,
+      "duration": "1h42",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": 474
     },
     {
       "id": 68,
