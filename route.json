@@ -630,5 +630,13 @@
     "country": "US",
     "lat": 61.179004,
     "lon": -149.992561
+  },
+  {
+    "icao": "CYXY",
+    "name": "Whitehorse / Erik Nielsen International Airport",
+    "muni": "Whitehorse",
+    "country": "CA",
+    "lat": 60.708533,
+    "lon": -135.065705
   }
 ]

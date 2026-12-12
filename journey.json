@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-10T14:21:42.186Z",
+  "updatedAt": "2026-12-11T15:23:58.054Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 78,
+    "completedFlights": 79,
     "totalFlights": 122,
-    "percent": 64
+    "percent": 65
   },
   "stats": {
-    "landings": 78,
-    "kilometers": 53584,
-    "flightMinutes": 11309,
-    "flightTime": "188h29"
+    "landings": 79,
+    "kilometers": 54427,
+    "flightMinutes": 11483,
+    "flightTime": "191h23"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Anchorage",
-    "country": "Estados Unidos",
-    "icao": "PANC",
-    "airportName": "",
-    "legId": 67
-  },
-  "next": {
     "city": "Whitehorse",
     "country": "Canadá",
     "icao": "CYXY",
     "airportName": "",
     "legId": 68
+  },
+  "next": {
+    "city": "Ft. St. John",
+    "country": "Canadá",
+    "icao": "CYXJ",
+    "airportName": "",
+    "legId": 69
   },
   "legs": [
     {
@@ -1375,12 +1375,12 @@
         "name": "Whitehorse",
         "icao": "CYXY"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 455,
+      "duration": "2h54",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": 843
     },
     {
       "id": 69,
