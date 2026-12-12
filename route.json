@@ -638,5 +638,13 @@
     "country": "CA",
     "lat": 60.708533,
     "lon": -135.065705
+  },
+  {
+    "icao": "CYXJ",
+    "name": "Fort St John / North Peace Regional Airport",
+    "muni": "Fort Saint John",
+    "country": "CA",
+    "lat": 56.238098,
+    "lon": -120.739998
   }
 ]
