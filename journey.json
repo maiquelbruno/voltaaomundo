@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-12T15:01:47.715Z",
+  "updatedAt": "2026-12-13T13:13:16.182Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 80,
+    "completedFlights": 81,
     "totalFlights": 122,
     "percent": 66
   },
   "stats": {
-    "landings": 80,
-    "kilometers": 55499,
-    "flightMinutes": 11680,
-    "flightTime": "194h40"
+    "landings": 81,
+    "kilometers": 56293,
+    "flightMinutes": 11823,
+    "flightTime": "197h03"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Ft. St. John",
-    "country": "Canadá",
-    "icao": "CYXJ",
-    "airportName": "",
-    "legId": 69
-  },
-  "next": {
     "city": "Calgary",
     "country": "Canadá",
     "icao": "CYYC",
     "airportName": "",
     "legId": 70
+  },
+  "next": {
+    "city": "Winnipeg",
+    "country": "Canadá",
+    "icao": "CYWG",
+    "airportName": "",
+    "legId": 71
   },
   "legs": [
     {
@@ -1409,12 +1409,12 @@
         "name": "Calgary",
         "icao": "CYYC"
       },
-      "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "completed": true,
+      "nm": 429,
+      "duration": "2h23",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": 795
     },
     {
       "id": 71,
@@ -1427,11 +1427,11 @@
         "icao": "CYWG"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 72,
@@ -1444,11 +1444,11 @@
         "icao": "KDPA"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 73,
@@ -1461,11 +1461,11 @@
         "icao": "KOSH"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 74,
@@ -1478,11 +1478,11 @@
         "icao": "KDPA"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 75,
@@ -1495,11 +1495,11 @@
         "icao": "KCBF"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 76,
@@ -1512,11 +1512,11 @@
         "icao": "KLXV"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 77,
@@ -1529,11 +1529,11 @@
         "icao": "KSPK"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 78,
@@ -1546,11 +1546,11 @@
         "icao": "KPGA"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 79,
@@ -1563,11 +1563,11 @@
         "icao": "KSEZ"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 80,

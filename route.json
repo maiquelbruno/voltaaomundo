@@ -646,5 +646,13 @@
     "country": "CA",
     "lat": 56.238098,
     "lon": -120.739998
+  },
+  {
+    "icao": "CYYC",
+    "name": "Calgary International Airport",
+    "muni": "Calgary",
+    "country": "CA",
+    "lat": 51.118822,
+    "lon": -114.009933
   }
 ]
