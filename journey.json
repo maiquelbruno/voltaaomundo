@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-13T13:13:16.182Z",
+  "updatedAt": "2026-12-14T03:39:30.499Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 81,
+    "completedFlights": 82,
     "totalFlights": 122,
-    "percent": 66
+    "percent": 67
   },
   "stats": {
-    "landings": 81,
-    "kilometers": 56293,
-    "flightMinutes": 11823,
-    "flightTime": "197h03"
+    "landings": 82,
+    "kilometers": 57512,
+    "flightMinutes": 12069,
+    "flightTime": "201h09"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Calgary",
-    "country": "Canadá",
-    "icao": "CYYC",
-    "airportName": "",
-    "legId": 70
-  },
-  "next": {
     "city": "Winnipeg",
     "country": "Canadá",
     "icao": "CYWG",
     "airportName": "",
     "legId": 71
+  },
+  "next": {
+    "city": "Du Page",
+    "country": "Estados Unidos",
+    "icao": "KDPA",
+    "airportName": "",
+    "legId": 72
   },
   "legs": [
     {
@@ -1426,12 +1426,12 @@
         "name": "Winnipeg",
         "icao": "CYWG"
       },
-      "completed": false,
-      "nm": null,
-      "duration": "",
+      "completed": true,
+      "nm": 658,
+      "duration": "4h06",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": null
+      "km": 1219
     },
     {
       "id": 72,

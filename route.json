@@ -654,5 +654,13 @@
     "country": "CA",
     "lat": 51.118822,
     "lon": -114.009933
+  },
+  {
+    "icao": "CYWG",
+    "name": "Winnipeg / James Armstrong Richardson International Airport",
+    "muni": "Winnipeg",
+    "country": "CA",
+    "lat": 49.909999847399995,
+    "lon": -97.2398986816
   }
 ]
