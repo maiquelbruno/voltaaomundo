@@ -662,5 +662,13 @@
     "country": "CA",
     "lat": 49.909999847399995,
     "lon": -97.2398986816
+  },
+  {
+    "icao": "KDPA",
+    "name": "Dupage Airport",
+    "muni": "Chicago/West Chicago",
+    "country": "US",
+    "lat": 41.90779877,
+    "lon": -88.24859619
   }
 ]

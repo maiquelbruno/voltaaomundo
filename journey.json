@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-14T03:39:30.499Z",
+  "updatedAt": "2026-12-14T14:16:25.397Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 82,
+    "completedFlights": 83,
     "totalFlights": 122,
-    "percent": 67
+    "percent": 68
   },
   "stats": {
-    "landings": 82,
-    "kilometers": 57512,
-    "flightMinutes": 12069,
-    "flightTime": "201h09"
+    "landings": 83,
+    "kilometers": 58795,
+    "flightMinutes": 12325,
+    "flightTime": "205h25"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Winnipeg",
-    "country": "Canadá",
-    "icao": "CYWG",
-    "airportName": "",
-    "legId": 71
-  },
-  "next": {
     "city": "Du Page",
     "country": "Estados Unidos",
     "icao": "KDPA",
     "airportName": "",
     "legId": 72
+  },
+  "next": {
+    "city": "Oshkosh",
+    "country": "Estados Unidos",
+    "icao": "KOSH",
+    "airportName": "",
+    "legId": 73
   },
   "legs": [
     {
@@ -1443,12 +1443,12 @@
         "name": "Du Page",
         "icao": "KDPA"
       },
-      "completed": false,
-      "nm": null,
-      "duration": "",
+      "completed": true,
+      "nm": 693,
+      "duration": "4h16",
       "chapter": "Alasca & Canadá",
       "continent": "Américas",
-      "km": null
+      "km": 1283
     },
     {
       "id": 73,
@@ -1580,11 +1580,11 @@
         "icao": "KOLS"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": 429,
+      "duration": "2h23",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": 0
+      "km": 795
     },
     {
       "id": 81,
@@ -1597,11 +1597,11 @@
         "icao": "MMLP"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": 658,
+      "duration": "4h06",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": 1219
     },
     {
       "id": 82,
@@ -1614,11 +1614,11 @@
         "icao": "MMPR"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 83,
@@ -1631,11 +1631,11 @@
         "icao": "MMAA"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 84,
@@ -1648,11 +1648,11 @@
         "icao": "MMTG"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 85,
@@ -1665,11 +1665,11 @@
         "icao": "MGGT"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 86,
@@ -1682,11 +1682,11 @@
         "icao": "MROC"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 87,
@@ -1699,11 +1699,11 @@
         "icao": "MPMG"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 88,
@@ -1716,11 +1716,11 @@
         "icao": "SKCG"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Retorno pela América do Sul",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 89,
@@ -1733,11 +1733,11 @@
         "icao": "SKCL"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "Retorno pela América do Sul",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 90,
