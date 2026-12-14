@@ -1,9 +1,9 @@
 {
   "schema": "voltaomundo.planning.v1",
-  "updatedAt": "2026-12-10T14:21:46.185Z",
+  "updatedAt": "2026-12-14T15:41:48.555Z",
   "title": "Volta ao Mundo",
   "description": "Planejamento previsto da jornada; a execução pode ser adaptada conforme autonomia e condições operacionais.",
-  "totalFlights": 122,
+  "totalFlights": 120,
   "continents": 5,
   "chapters": [
     {
@@ -652,20 +652,6 @@
           "id": "72",
           "from": "Winnipeg",
           "fromIcao": "CYWG",
-          "to": "Du Page",
-          "toIcao": "KDPA"
-        },
-        {
-          "id": "73",
-          "from": "Du Page",
-          "fromIcao": "KDPA",
-          "to": "Oshkosh",
-          "toIcao": "KOSH"
-        },
-        {
-          "id": "74",
-          "from": "Oshkosh",
-          "fromIcao": "KOSH",
           "to": "Du Page",
           "toIcao": "KDPA"
         }
