@@ -670,5 +670,13 @@
     "country": "US",
     "lat": 41.90779877,
     "lon": -88.24859619
+  },
+  {
+    "icao": "KCBF",
+    "name": "Council Bluffs Municipal Airport",
+    "muni": "Council Bluffs",
+    "country": "US",
+    "lat": 41.2592010498,
+    "lon": -95.760597229
   }
 ]
