@@ -1,17 +1,17 @@
 {
   "schema": "voltaomundo.journey.v1",
-  "updatedAt": "2026-12-15T14:36:23.013Z",
+  "updatedAt": "2026-12-16T13:53:49.224Z",
   "title": "Volta ao Mundo",
   "progress": {
-    "completedFlights": 84,
+    "completedFlights": 85,
     "totalFlights": 120,
-    "percent": 70
+    "percent": 71
   },
   "stats": {
-    "landings": 84,
-    "kilometers": 59483,
-    "flightMinutes": 12517,
-    "flightTime": "208h37"
+    "landings": 85,
+    "kilometers": 60490,
+    "flightMinutes": 12740,
+    "flightTime": "212h20"
   },
   "continents": {
     "completed": 5,
@@ -25,18 +25,18 @@
     ]
   },
   "current": {
-    "city": "Council Bluffs",
-    "country": "Estados Unidos",
-    "icao": "KCBF",
-    "airportName": "",
-    "legId": 75
-  },
-  "next": {
     "city": "Leadville",
     "country": "Estados Unidos",
     "icao": "KLXV",
     "airportName": "",
     "legId": 76
+  },
+  "next": {
+    "city": "Spanish Fork",
+    "country": "Estados Unidos",
+    "icao": "KSPK",
+    "airportName": "",
+    "legId": 77
   },
   "legs": [
     {
@@ -1477,12 +1477,12 @@
         "name": "Leadville",
         "icao": "KLXV"
       },
-      "completed": false,
-      "nm": null,
-      "duration": "",
+      "completed": true,
+      "nm": 544,
+      "duration": "3h43",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": null
+      "km": 1007
     },
     {
       "id": 77,
@@ -1546,11 +1546,11 @@
         "icao": "KOLS"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": 429,
+      "duration": "2h23",
       "chapter": "Oeste dos EUA",
       "continent": "Américas",
-      "km": 0
+      "km": 795
     },
     {
       "id": 81,
@@ -1563,11 +1563,11 @@
         "icao": "MMLP"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": 658,
+      "duration": "4h06",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": 1219
     },
     {
       "id": 82,
@@ -1580,11 +1580,11 @@
         "icao": "MMPR"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": 693,
+      "duration": "4h16",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": 1283
     },
     {
       "id": 83,
@@ -1597,11 +1597,11 @@
         "icao": "MMAA"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": 371,
+      "duration": "3h12",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": 687
     },
     {
       "id": 84,
@@ -1614,11 +1614,11 @@
         "icao": "MMTG"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 85,
@@ -1631,11 +1631,11 @@
         "icao": "MGGT"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 86,
@@ -1648,11 +1648,11 @@
         "icao": "MROC"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 87,
@@ -1665,11 +1665,11 @@
         "icao": "MPMG"
       },
       "completed": false,
-      "nm": 0,
-      "duration": "0h00",
+      "nm": null,
+      "duration": "",
       "chapter": "México & América Central",
       "continent": "Américas",
-      "km": 0
+      "km": null
     },
     {
       "id": 88,

@@ -678,5 +678,13 @@
     "country": "US",
     "lat": 41.2592010498,
     "lon": -95.760597229
+  },
+  {
+    "icao": "KLXV",
+    "name": "Lake County Airport",
+    "muni": "Leadville",
+    "country": "US",
+    "lat": 39.220298767100005,
+    "lon": -106.317001343
   }
 ]
