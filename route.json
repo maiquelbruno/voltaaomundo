@@ -686,5 +686,21 @@
     "country": "US",
     "lat": 39.220298767100005,
     "lon": -106.317001343
+  },
+  {
+    "icao": "KSPK",
+    "name": "Spanish Fork Municipal Airport/Woodhouse Field",
+    "muni": "Spanish Fork",
+    "country": "US",
+    "lat": 40.145027,
+    "lon": -111.667694
+  },
+  {
+    "icao": "KPGA",
+    "name": "Page Municipal Airport",
+    "muni": "Page",
+    "country": "US",
+    "lat": 36.924234,
+    "lon": -111.447716
   }
 ]
